@@ -1,0 +1,6 @@
+{
+  "name": "AI·에듀테크 활용 약속 바인더",
+  "description": "중학생이 5대 핵심 가치(주도성·합목적성·포용성·안전성·투명성) 투명 포토카드 배지를 모아 15개 약속 다짐서를 PNG로 완성하는 인터랙티브 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

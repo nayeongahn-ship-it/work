@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI·에듀테크 활용 약속 바인더</title>
+    <meta
+      name="description"
+      content="중학생이 5대 핵심 가치(주도성·합목적성·포용성·안전성·투명성) 투명 포토카드 배지를 모아 15개 약속 다짐서를 PNG로 완성하는 인터랙티브 웹앱입니다."
+    />
+    <meta property="og:title" content="AI·에듀테크 활용 약속 바인더" />
+    <meta
+      property="og:description"
+      content="중학생이 5대 핵심 가치 투명 포토카드 배지를 모아 15개 약속 다짐서를 완성하는 웹앱입니다."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora-bg" aria-hidden="true">
+      <img class="bg-photo" src="assets/enchanted_tree_bg.jpg" alt="" />
+      <div class="bg-scrim"></div>
+      <div class="aurora-orb orb-blue"></div>
+      <div class="aurora-orb orb-green"></div>
+      <div class="aurora-orb orb-pink"></div>
+      <div class="aurora-orb orb-violet"></div>
+      <div class="aurora-orb orb-cyan"></div>
+      <div class="aurora-grid"></div>
+    </div>
+
+    <main class="viewport-shell" id="appRoot" aria-live="polite">
+      <div class="stage-frame" id="stageFrame">
+        <!-- 상단 미니 바인더 바 (시작 화면 제외 표시) -->
+        <header class="top-bar is-hidden" id="topBar" aria-label="핵심 가치 배지 바인더">
+          <button
+            type="button"
+            class="brand-btn"
+            id="brandHomeBtn"
+            title="시작 화면으로 돌아가기"
+          >
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">AI·에듀테크 활용 약속</span>
+          </button>
+
+          <nav class="mini-binder" id="miniBinder" aria-label="모은 배지 5칸 슬롯"></nav>
+
+          <div class="top-actions">
+            <span class="badge-counter" id="badgeCounter" aria-live="polite">0 / 5</span>
+            <button
+              type="button"
+              class="top-cert-btn"
+              id="topCertBtn"
+              disabled
+            >
+              다짐서 보기
+            </button>
+          </div>
+        </header>
+
+        <!-- 단일 화면 본문 영역 (한 번에 한 화면, 스크롤 없음) -->
+        <section class="screen-host" id="screenHost"></section>
+
+        <!-- 배지 확대 보기 팝업 -->
+        <div
+          class="modal-backdrop is-hidden"
+          id="badgeModal"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="badgeModalTitle"
+        >
+          <div class="modal-glass">
+            <button
+              type="button"
+              class="modal-close"
+              id="badgeModalClose"
+              aria-label="배지 상세 닫기"
+            >
+              닫기
+            </button>
+            <div class="modal-card-slot" id="badgeModalCardSlot"></div>
+            <div class="modal-info">
+              <p class="modal-kicker" id="badgeModalKicker"></p>
+              <h2 class="modal-title" id="badgeModalTitle"></h2>
+              <p class="modal-desc" id="badgeModalDesc"></p>
+              <button type="button" class="btn-secondary" id="badgeModalJumpBtn">
+                이 가치 화면 보기
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 안내 토스트 -->
+        <div class="toast is-hidden" id="toast" role="status" aria-live="polite"></div>
+      </div>
+    </main>
+
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="목운중학교 교표">
+  <!-- 상단 파란 타원 -->
+  <ellipse cx="60" cy="36" rx="46" ry="20" fill="#0095eb" />
+  <!-- 하단 초록 타원 -->
+  <ellipse cx="60" cy="82" rx="52" ry="22" fill="#50a626" />
+  <!-- 가운데 흰색 木(목) -->
+  <g fill="none" stroke="#ffffff" stroke-width="11.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- 세로 획 -->
+    <line x1="60" y1="31" x2="60" y2="98" />
+    <!-- 가로 획 -->
+    <line x1="33" y1="56" x2="87" y2="56" />
+    <!-- 왼쪽 뻗은 획 -->
+    <path d="M 56 60 Q 48 76 34 89" />
+    <!-- 오른쪽 뻗은 획 -->
+    <path d="M 64 60 Q 72 76 86 89" />
+  </g>
+  <!-- 가로 획 끝이 양쪽 곡선과 자연스럽게 이어지도록 가운데 보강 -->
+  <rect x="52" y="50" width="16" height="15" fill="#ffffff" />
+</svg>
